@@ -1,5 +1,3 @@
-# -
-В этом коде мы с помощью пайтона решаем задачи с комбинаторикой 
 import math
 import tkinter as tk
 from tkinter import ttk, messagebox
@@ -34,13 +32,13 @@ if platform.system() == "Windows":
 def faktorial(n):
     return math.factorial(n)
 
-def perestanovka(n):
+def kaitaretteu(n):
     return faktorial(n)
 
-def razmeshenie(n, k):
+def ornalastiru(n, k):
     return faktorial(n) // faktorial(n - k)
 
-def sochetanie(n, k):
+def kombinacia(n, k):
     return faktorial(n) // (faktorial(k) * faktorial(n - k))
 
 # ----------------------------------------
@@ -147,9 +145,9 @@ def esepteu():
         messagebox.showerror("Қате", "n және k мәндері: 0 ≤ k ≤ n болу керек.")
         return
 
-    p = perestanovka(n)
-    a = razmeshenie(n, k)
-    c = sochetanie(n, k)
+    p = kaitaretteu(n)
+    a = ornalastiru(n, k)
+    c = kombinacia(n, k)
 
     # Нәтижені форматтап беру (оқылуы жақсы болуы үшін үтірмен бөліп көрсету)
     def with_sep(x):
